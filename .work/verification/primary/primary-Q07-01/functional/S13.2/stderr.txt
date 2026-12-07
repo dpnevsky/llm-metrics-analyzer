@@ -1,0 +1,1 @@
+ERROR: expected exactly one input file

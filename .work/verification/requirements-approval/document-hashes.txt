@@ -1,0 +1,12 @@
+﻿
+
+Algorithm : SHA256
+Hash      : E9CBDF488DF12B903A1D3C76F817BC6F798C2EF704E4ECB90927C9ACD59F31D9
+Path      : C:\Users\pnana\IdeaProjects\llm-metrics-analyzer\docs\requirements\requirements-v1.0.md
+
+Algorithm : SHA256
+Hash      : 38B58976F9A3EC79F20BEB2548FC85D437A3F7D921EC4C651144B6DD801E1E1A
+Path      : C:\Users\pnana\IdeaProjects\llm-metrics-analyzer\.work\completion-criteria-v1.0.md
+
+
+

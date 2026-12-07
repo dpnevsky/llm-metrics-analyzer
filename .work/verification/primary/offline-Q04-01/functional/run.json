@@ -1,0 +1,16 @@
+{
+    "date":  "2026-12-07T18:47:32.8298620+03:00",
+    "requirements":  "1.0",
+    "scenarios":  "1.0",
+    "version":  "f2efb8f415d89df3024c13043e2674db9e9d2b38",
+    "gitHead":  "f2efb8f415d89df3024c13043e2674db9e9d2b38",
+    "gitStatus":  "",
+    "jar":  "C:\\Users\\danil\\IdeaProjects\\llm-metrics-analyzer\\target\\llm-metrics-analyzer-1.0-SNAPSHOT.jar",
+    "jarSha256":  "346BFAFDF7B3FC935F7A0710E5E60923A82E7C756006EAC4D245CE484E15E800",
+    "pomSha256":  "CB390EFB71A8DC2928067F19BA492D708F9B0CDB7029F9651E9BE3879AAB258D",
+    "java":  "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.10.7-hotspot\\bin\\java.exe",
+    "phase":  "primary",
+    "cases":  [
+                  "S01"
+              ]
+}

@@ -1,0 +1,17 @@
+{
+    "date":  "2026-12-07T19:30:03.1475704+03:00",
+    "requirements":  "1.0",
+    "scenarios":  "1.0",
+    "version":  "DEF-01-before-fix",
+    "gitHead":  "f2efb8f415d89df3024c13043e2674db9e9d2b38",
+    "gitStatus":  " M src/main/java/com/dpnevsky/LlmMetricsAnalyzer.java\r\n M src/test/java/ArgumentProbe.java\r\n M src/test/resources/data/duplicates.csv\r\n M src/test/resources/data/header-only.csv\r\n M src/test/resources/data/invalid-field-01.csv\r\n M src/test/resources/data/invalid-field-02.csv\r\n M src/test/resources/data/invalid-field-03.csv\r\n M src/test/resources/data/invalid-field-04.csv\r\n M src/test/resources/data/invalid-field-05.csv\r\n M src/test/resources/data/invalid-field-06.csv\r\n M src/test/resources/data/invalid-field-07.csv\r\n M src/test/resources/data/invalid-field-08.csv\r\n M src/test/resources/data/invalid-field-09.csv\r\n M src/test/resources/data/invalid-field-10.csv\r\n M src/test/resources/data/invalid-field-11.csv\r\n M src/test/resources/data/invalid-field-12.csv\r\n M src/test/resources/data/invalid-field-13.csv\r\n M src/test/resources/data/invalid-field-14.csv\r\n M src/test/resources/data/invalid-field-15.csv\r\n M src/test/resources/data/invalid-field-16.csv\r\n M src/test/resources/data/invalid-field-17.csv\r\n M src/test/resources/data/invalid-field-18.csv\r\n M src/test/resources/data/invalid-field-19.csv\r\n M src/test/resources/data/invalid-field-20.csv\r\n M src/test/resources/data/invalid-field-21.csv\r\n M src/test/resources/data/invalid-field-22.csv\r\n M src/test/resources/data/invalid-field-23.csv\r\n M src/test/resources/data/invalid-field-24.csv\r\n M src/test/resources/data/invalid-field-25.csv\r\n M src/test/resources/data/invalid-field-26.csv\r\n M src/test/resources/data/invalid-header-02.csv\r\n M src/test/resources/data/invalid-header-03.csv\r\n M src/test/resources/data/invalid-header-04.csv\r\n M src/test/resources/data/invalid-header-05.csv\r\n M src/test/resources/data/invalid-header-06.csv\r\n M src/test/resources/data/invalid-header-07.csv\r\n M src/test/resources/data/invalid-header-08.csv\r\n M src/test/resources/data/invalid-header-09.csv\r\n M src/test/resources/data/invalid-record-01.csv\r\n M src/test/resources/data/invalid-record-02.csv\r\n M src/test/resources/data/invalid-utf8.csv\r\n M src/test/resources/data/locked.csv\r\n M src/test/resources/data/max-values.csv\r\n M src/test/resources/data/percentiles.csv\r\n M src/test/resources/data/rounding.csv\r\n M \"src/test/resources/data/sample with spaces.csv\"\r\n M src/test/resources/data/sample-no-extension\r\n M src/test/resources/data/sample-no-final-newline.csv\r\n M src/test/resources/data/sample.csv\r\n M src/test/resources/data/single-error-zero.csv\r\n M src/test/resources/data/single-success.csv\r\n M src/test/resources/data/valid-model-zeroes.csv\r\n",
+    "jar":  "C:\\Users\\danil\\IdeaProjects\\llm-metrics-analyzer-def-01\\target\\llm-metrics-analyzer-1.0-SNAPSHOT.jar",
+    "jarSha256":  "71BE81F393E0F534F955B27177292488F473D0297B909FA3B58B4805B9ADCD9B",
+    "pomSha256":  "6F70A593F78BFD07E0B165BC7E086F0AAB246AA94ED4DA0071C3B415C9BAD34E",
+    "java":  "C:\\Users\\danil\\.jdks\\corretto-17.0.14\\bin\\java.exe",
+    "phase":  "primary",
+    "runnerVersion":  "1.1",
+    "cases":  [
+                  "S01"
+              ]
+}

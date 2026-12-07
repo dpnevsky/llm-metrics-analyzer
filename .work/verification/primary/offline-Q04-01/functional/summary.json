@@ -1,0 +1,11 @@
+{
+    "date":  "2026-12-07T18:47:33.0902601+03:00",
+    "cases":  1,
+    "pass":  0,
+    "fail":  1,
+    "blocked":  0,
+    "jarUnchanged":  true,
+    "endGitHead":  "f2efb8f415d89df3024c13043e2674db9e9d2b38",
+    "endGitStatus":  "",
+    "finalVersionCheck":  true
+}

@@ -1,0 +1,26 @@
+{
+    "id":  "S11.18",
+    "date":  "2026-12-07T19:45:37.2964967+03:00",
+    "requirements":  "1.0",
+    "scenarios":  "1.0",
+    "version":  "DEF-01-after-fix-Q06",
+    "java":  "C:\\Users\\danil\\.jdks\\corretto-17.0.14\\bin\\java.exe",
+    "arguments":  [
+                      "-jar",
+                      "C:\\Users\\danil\\IdeaProjects\\llm-metrics-analyzer\\target\\llm-metrics-analyzer-1.0-SNAPSHOT.jar",
+                      "src/test/resources/data/invalid-field-18.csv"
+                  ],
+    "workingDirectory":  "C:\\Users\\danil\\IdeaProjects\\llm-metrics-analyzer",
+    "expectedExit":  1,
+    "expectedStdout":  "expected-stdout.txt",
+    "expectedStderr":  "expected-stderr.txt",
+    "actualExit":  1,
+    "actualStdout":  "stdout.txt",
+    "actualStderr":  "stderr.txt",
+    "status":  "PASS",
+    "details":  "",
+    "jarSha256":  "5805426416610FC593F94BD88E5719BC6659A3C699B7B15B6A03DB6DD8A0319E",
+    "stdoutMatches":  true,
+    "stderrMatches":  true,
+    "exitMatches":  true
+}

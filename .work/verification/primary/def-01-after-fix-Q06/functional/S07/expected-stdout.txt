@@ -1,0 +1,13 @@
+total_requests=32
+successful_requests=31
+failed_requests=1
+error_rate_percent=3.13
+avg_latency_ms=0.13
+min_latency_ms=0
+max_latency_ms=1
+p50_latency_ms=0
+p95_latency_ms=1
+p99_latency_ms=1
+total_input_tokens=0
+total_output_tokens=0
+total_tokens=0

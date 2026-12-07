@@ -1,0 +1,36 @@
+{
+    "id":  "S11.25",
+    "date":  "2026-12-07T18:46:21.9563614+03:00",
+    "requirements":  "1.0",
+    "scenarios":  "1.0",
+    "version":  "f2efb8f415d89df3024c13043e2674db9e9d2b38",
+    "java":  "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.10.7-hotspot\\bin\\java.exe",
+    "arguments":  [
+                      "-jar",
+                      "C:\\Users\\danil\\IdeaProjects\\llm-metrics-analyzer\\target\\llm-metrics-analyzer-1.0-SNAPSHOT.jar",
+                      "src/test/resources/data/invalid-field-25.csv"
+                  ],
+    "workingDirectory":  "C:\\Users\\danil\\IdeaProjects\\llm-metrics-analyzer",
+    "expectedExit":  1,
+    "expectedStdout":  "expected-stdout.txt",
+    "expectedStderr":  "expected-stderr.txt",
+    "actualExit":  [
+                       {
+
+                       },
+                       {
+
+                       },
+                       1
+                   ],
+    "actualStdout":  "stdout.txt",
+    "actualStderr":  "stderr.txt",
+    "status":  "PASS",
+    "details":  "",
+    "jarSha256":  "346BFAFDF7B3FC935F7A0710E5E60923A82E7C756006EAC4D245CE484E15E800",
+    "stdoutMatches":  true,
+    "stderrMatches":  true,
+    "exitMatches":  [
+                        1
+                    ]
+}

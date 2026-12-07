@@ -2,6 +2,28 @@
 
 A Java 17 command-line application for analyzing LLM request metrics from a local CSV file. It reports request counts, error rate, latency statistics and token usage across all records. No runtime third-party dependencies, network access, database or external services are required.
 
+## Structured prompt engineering case study
+
+This repository documents an AI-assisted software development workflow, from formal requirements to final acceptance. The small CLI application is the implementation target; the main engineering case study is the documented process, verification and human decisions.
+
+The development record includes 12 requirements, 19 completion criteria, six process steps, 22 recorded prompts with their corresponding responses, and an execution journal with 43 records. The recorded final verification reports 64 successful functional checks and eight successful technical checks. A deliberately introduced defect was reproduced and corrected in a separate experimental copy.
+
+| Engineering artifact | Location |
+| --- | --- |
+| Requirements | [Technical requirements](docs/requirements/requirements-v1.0.md) |
+| Completion criteria | [Completion criteria](.work/completion-criteria-v1.0.md) |
+| Process design | [Original process map](.work/process/process-map-v1.0.md) · [Approved process map](.work/process/process-map-v1.1.md) |
+| Separate-context audit | [Audit request](.work/transfer/process-audit-v1.0/audit-prompt-v1.0.md) · [Audit response](.work/transfer/process-audit-v1.0/audit-response-v1.0.md) |
+| Step contracts | [Contracts](.work/process/step-contracts-v1.0.md) · [Prepared prompts](.work/prompts/prepared) · [Conditional prompt](.work/prompts/prepared-conditional) |
+| Execution record | [All prompts and responses](.work/prompts) · [Journal](.work/journal/journal.md) |
+| Verification | [Scenario specification](.work/process/scenarios-v1.0.md) · [Expected results](.work/process/expected-v1.0) · [Final functional summary](.work/verification/final/final-01/functional/summary.json) |
+| Defect recovery | [DEF-01 experiment](.work/verification/failures/DEF-01) |
+| Traceability and acceptance | [Traceability matrix](.work/verification/final/final-01/traceability-v1.0.md) · [Final completion record](.work/prompts/Q11-response-v1.0.md) |
+
+The `.work` directory preserves the original process materials, including unsuccessful intermediate runs and corrective actions. The records are primarily in Russian. Historical run identifiers, local paths and recorded statuses refer to their original execution environment. They are evidence of that development process, not CI results from the current publication commit.
+
+The application implementation verified during the process is commit `f2efb8f415d89df3024c13043e2674db9e9d2b38`. The publication commit preserves the Java implementation and the preceding Git history.
+
 ## Requirements
 
 - JDK 17

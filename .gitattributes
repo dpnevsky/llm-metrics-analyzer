@@ -1,0 +1,4 @@
+# Preserve verification artifacts and test fixtures byte-for-byte.
+/.work/** -text
+/docs/requirements/requirements-v1.0.md -text
+/src/test/resources/data/** -text

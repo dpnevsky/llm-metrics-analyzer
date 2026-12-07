@@ -1,0 +1,8 @@
+﻿commit b509d2d34d67f52ba1e9e77c10bae27ef18ff71f
+Author: Danil Pnevsky <dpnevsky@gmail.com>
+Date:   Mon Dec 7 05:31:42 2026 +0300
+
+    Define application requirements v1.0
+
+ docs/requirements/requirements-v1.0.md | 16 ++++++++--------
+ 1 file changed, 8 insertions(+), 8 deletions(-)

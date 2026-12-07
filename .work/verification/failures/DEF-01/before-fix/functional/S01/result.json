@@ -1,0 +1,26 @@
+{
+    "id":  "S01",
+    "date":  "2026-12-07T19:30:03.1788115+03:00",
+    "requirements":  "1.0",
+    "scenarios":  "1.0",
+    "version":  "DEF-01-before-fix",
+    "java":  "C:\\Users\\danil\\.jdks\\corretto-17.0.14\\bin\\java.exe",
+    "arguments":  [
+                      "-jar",
+                      "C:\\Users\\danil\\IdeaProjects\\llm-metrics-analyzer-def-01\\target\\llm-metrics-analyzer-1.0-SNAPSHOT.jar",
+                      "src/test/resources/data/sample.csv"
+                  ],
+    "workingDirectory":  "C:\\Users\\danil\\IdeaProjects\\llm-metrics-analyzer-def-01",
+    "expectedExit":  0,
+    "expectedStdout":  "expected-stdout.txt",
+    "expectedStderr":  "expected-stderr.txt",
+    "actualExit":  0,
+    "actualStdout":  "stdout.txt",
+    "actualStderr":  "stderr.txt",
+    "status":  "FAIL",
+    "details":  "Observed mismatch; cause not established.",
+    "jarSha256":  "71BE81F393E0F534F955B27177292488F473D0297B909FA3B58B4805B9ADCD9B",
+    "stdoutMatches":  false,
+    "stderrMatches":  true,
+    "exitMatches":  true
+}

@@ -1,0 +1,26 @@
+{
+    "id":  "S07",
+    "date":  "2026-12-07T18:59:55.3474942+03:00",
+    "requirements":  "1.0",
+    "scenarios":  "1.0",
+    "version":  "f2efb8f415d89df3024c13043e2674db9e9d2b38",
+    "java":  "C:\\Users\\danil\\.jdks\\corretto-17.0.14\\bin\\java.exe",
+    "arguments":  [
+                      "-jar",
+                      "C:\\Users\\danil\\IdeaProjects\\llm-metrics-analyzer\\target\\llm-metrics-analyzer-1.0-SNAPSHOT.jar",
+                      "src/test/resources/data/rounding.csv"
+                  ],
+    "workingDirectory":  "C:\\Users\\danil\\IdeaProjects\\llm-metrics-analyzer",
+    "expectedExit":  0,
+    "expectedStdout":  "expected-stdout.txt",
+    "expectedStderr":  "expected-stderr.txt",
+    "actualExit":  0,
+    "actualStdout":  "stdout.txt",
+    "actualStderr":  "stderr.txt",
+    "status":  "PASS",
+    "details":  "",
+    "jarSha256":  "1E8DAD1338B3CAE09A8CEED15158D177BC2751AC593945782015ADC1D43203B3",
+    "stdoutMatches":  true,
+    "stderrMatches":  true,
+    "exitMatches":  true
+}
