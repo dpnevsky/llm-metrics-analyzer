@@ -1,0 +1,2 @@
+model,status,latency_ms,input_tokens,output_tokens
+model-a,SUCCESS,1e3,10,20
